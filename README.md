@@ -6,6 +6,10 @@ My GitHub profile is a collection of tools developed through my academic work. T
 
 ## Research Tools
 
+**[agreeR](https://github.com/sguppy-91/agreeR)**
+
+- Custom R package that automates statistical workflows I frequently use as part of my research investigating measurement validity in sport and exercise science.
+
 **[cmj-processor](https://github.com/sguppy-91/cmj-processor)**
 
 - Custom Python workflow for processing and analysing countermovement jump force-time curve data
@@ -13,7 +17,3 @@ My GitHub profile is a collection of tools developed through my academic work. T
 **[imtp-processor](https://github.com/sguppy-91/imtp-processor)**
 
 - Custom Python workflow for processing and analysing isometric mid-thigh pull force-time curve data
-
-**[agreeR](https://github.com/sguppy-91/agreeR)**
-
-- Custom R package that automates statistical workflows I frequently use as part of my research investigating measurement validity in sport and exercise science.
